@@ -1,1 +1,218 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Adrian Ariel - C# / .NET Developer">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="899" height="259" rx="10"/>
+    </clipPath>
+
+    <!-- Matte obsidian black background -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08080A"/>
+      <stop offset="55%" stop-color="#0C0C0F"/>
+      <stop offset="100%" stop-color="#121216"/>
+    </linearGradient>
+
+    <!-- Subtle radial sheen on right side -->
+    <radialGradient id="ambientSheen" cx="84%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.018"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Hairline frame border gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#35353D"/>
+      <stop offset="45%" stop-color="#222228"/>
+      <stop offset="100%" stop-color="#1A1A1F"/>
+    </linearGradient>
+
+    <!-- Dot grid pattern -->
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#FFFFFF"/>
+    </pattern>
+
+    <!-- Left-to-right mask to fade dot grid -->
+    <linearGradient id="gridMaskGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="46%" stop-color="#000000"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <mask id="gridFade">
+      <rect x="0" y="0" width="900" height="260" fill="url(#gridMaskGrad)"/>
+    </mask>
+
+    <!-- Base divider line -->
+    <linearGradient id="ruleBase" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E4E4E7" stop-opacity="0.72"/>
+      <stop offset="22%" stop-color="#52525B" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#27272A" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Animated shimmer beam along divider -->
+    <linearGradient id="shimmerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="ruleClip">
+      <rect x="0" y="150" width="460" height="3"/>
+    </clipPath>
+
+    <style>
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif;
+      }
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+      }
+      .eyebrow {
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 3px;
+        fill: #8E8E98;
+      }
+      .name {
+        font-size: 48px;
+        font-weight: 600;
+        letter-spacing: -0.9px;
+        fill: #F4F4F5;
+      }
+      .stack {
+        font-size: 12.5px;
+        letter-spacing: 0.35px;
+        fill: #A1A1AA;
+      }
+      .stack-primary {
+        fill: #E4E4E7;
+        font-weight: 600;
+      }
+      .sep {
+        fill: #52525B;
+      }
+      .handle {
+        font-size: 11.5px;
+        letter-spacing: 0.6px;
+        fill: #6E6E77;
+      }
+      .csharp-mark {
+        font-size: 38px;
+        font-weight: 600;
+        letter-spacing: -1px;
+        fill: #E4E4E7;
+        fill-opacity: 0.22;
+      }
+      .dot-pulse {
+        animation: dotPulse 3.4s ease-in-out infinite;
+      }
+      .sheen-anim {
+        animation: sheenBreathe 7s ease-in-out infinite;
+      }
+      .shimmer {
+        animation: sweep 5.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      }
+      .frame-breathe {
+        animation: frameFade 6s ease-in-out infinite;
+      }
+      .scan-line {
+        animation: scanY 8s ease-in-out infinite;
+      }
+      .fade-in-1 {
+        animation: softReveal 0.8s ease-out both;
+      }
+      .fade-in-2 {
+        animation: softReveal 0.8s ease-out 0.12s both;
+      }
+      .fade-in-3 {
+        animation: softReveal 0.8s ease-out 0.24s both;
+      }
+
+      @keyframes dotPulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @keyframes sheenBreathe {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+      @keyframes sweep {
+        0% { transform: translateX(-140px); opacity: 0; }
+        12% { opacity: 0.9; }
+        55% { transform: translateX(480px); opacity: 0.8; }
+        65%, 100% { transform: translateX(480px); opacity: 0; }
+      }
+      @keyframes frameFade {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes scanY {
+        0%, 100% { transform: translateY(0px); opacity: 0.03; }
+        50% { transform: translateY(152px); opacity: 0.11; }
+      }
+      @keyframes softReveal {
+        from { opacity: 0; transform: translateY(6px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Matte Black Background -->
+    <rect x="0" y="0" width="900" height="260" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="900" height="260" fill="url(#ambientSheen)" class="sheen-anim"/>
+
+    <!-- Subtle Dot Matrix on Right -->
+    <rect x="0" y="0" width="900" height="260" fill="url(#dotGrid)" opacity="0.075" mask="url(#gridFade)"/>
+
+    <!-- Right-side Minimal Architectural C# Frame -->
+    <g transform="translate(688, 54)">
+      <rect x="0" y="0" width="152" height="152" rx="6" fill="#0B0B0E" fill-opacity="0.55" stroke="#FFFFFF" stroke-opacity="0.065" stroke-width="1"/>
+      <rect x="18" y="18" width="116" height="116" rx="4" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1" class="frame-breathe"/>
+
+      <!-- Minimal scanning hairline inside box -->
+      <line x1="1" y1="0" x2="151" y2="0" stroke="#E4E4E7" stroke-width="1" class="scan-line"/>
+
+      <!-- Subtle C# Monogram -->
+      <text x="76" y="89" text-anchor="middle" class="mono csharp-mark">C#</text>
+
+      <!-- Tiny corner ticks -->
+      <g stroke="#71717A" stroke-width="1" opacity="0.55">
+        <path d="M 0 12 L 0 0 L 12 0" fill="none"/>
+        <path d="M 140 0 L 152 0 L 152 12" fill="none"/>
+        <path d="M 0 140 L 0 152 L 12 152" fill="none"/>
+        <path d="M 140 152 L 152 152 L 152 140" fill="none"/>
+      </g>
+    </g>
+
+    <!-- Minimal vertical accent bar -->
+    <rect x="52" y="62" width="2" height="136" rx="1" fill="#E4E4E7" opacity="0.14"/>
+
+    <!-- Typography -->
+    <g transform="translate(76, 0)">
+      <!-- Eyebrow -->
+      <g class="fade-in-1">
+        <circle class="dot-pulse" cx="4" cy="72" r="2.6" fill="#E4E4E7"/>
+        <text x="16" y="76" class="sans eyebrow">C# / .NET DEVELOPER</text>
+      </g>
+
+      <!-- Main Name -->
+      <text x="0" y="131" class="sans name fade-in-2">Adrian Ariel</text>
+
+      <!-- Hairline divider + subtle animated light sweep -->
+      <rect x="0" y="151" width="460" height="1" fill="url(#ruleBase)"/>
+      <g clip-path="url(#ruleClip)">
+        <rect class="shimmer" x="0" y="150.6" width="120" height="1.8" fill="url(#shimmerGrad)"/>
+      </g>
+
+      <!-- Tech stack (C# / .NET highlighted first) -->
+      <text x="0" y="182" class="mono stack fade-in-3">
+        <tspan class="stack-primary">C#</tspan><tspan class="sep"> · </tspan><tspan class="stack-primary">.NET</tspan><tspan class="sep"> · </tspan>ASP.NET Core<tspan class="sep"> · </tspan>EF Core<tspan class="sep"> · </tspan>SignalR<tspan class="sep"> · </tspan>JavaScript<tspan class="sep"> · </tspan>Python
+      </text>
+
+      <!-- Subtle handle -->
+      <text x="0" y="216" class="mono handle fade-in-3">github.com/adrian-ariel</text>
+    </g>
+  </g>
+
+  <!-- Crisp 1px outer frame -->
+  <rect x="0.5" y="0.5" width="899" height="259" rx="10" fill="none" stroke="url(#borderGrad)" stroke-width="1"/>
+</svg>
