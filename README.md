@@ -1,148 +1,148 @@
-<img width="900" height="260" alt="header (3)" src="https://github.com/user-attachments/assets/82d3203e-e9d9-44f7-b35f-946894dfa659" />
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Adrian Ariel - Full-Stack Developer">
-  <defs>
-    <clipPath id="cardClip">
-      <rect x="0.5" y="0.5" width="899" height="259" rx="10"/>
-    </clipPath>
+<div align="center">
 
-    <!-- Matte obsidian background gradient -->
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#09090B"/>
-      <stop offset="55%" stop-color="#0D0D10"/>
-      <stop offset="100%" stop-color="#121216"/>
-    </linearGradient>
+<img src="./header.svg" width="100%" alt="Cabeçalho animado de Adrian Ariel" />
 
-    <!-- Very subtle top-right ambient sheen -->
-    <radialGradient id="sheen" cx="82%" cy="18%" r="48%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.055"/>
-      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.015"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </radialGradient>
+<p>
+  <a href="https://github.com/pedaeadr-hash">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/adrian-ariel-2b23b3349/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:pedaeadr@gmail.com">E-mail</a>
+</p>
 
-    <!-- Subtle hairline border gradient -->
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#34343B"/>
-      <stop offset="40%" stop-color="#222227"/>
-      <stop offset="100%" stop-color="#1C1C21"/>
-    </linearGradient>
+</div>
 
-    <!-- Subtle dot grid pattern on the right -->
-    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="0.9" fill="#FFFFFF"/>
-    </pattern>
+---
 
-    <!-- Mask to fade the dot grid gently toward the left -->
-    <linearGradient id="gridMaskGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#000000"/>
-      <stop offset="48%" stop-color="#000000"/>
-      <stop offset="100%" stop-color="#FFFFFF"/>
-    </linearGradient>
-    <mask id="gridFade">
-      <rect x="0" y="0" width="900" height="260" fill="url(#gridMaskGrad)"/>
-    </mask>
+## Sobre mim
 
-    <!-- Divider gradient -->
-    <linearGradient id="ruleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E4E4E7" stop-opacity="0.9"/>
-      <stop offset="18%" stop-color="#E4E4E7" stop-opacity="0.25"/>
-      <stop offset="100%" stop-color="#27272A" stop-opacity="0"/>
-    </linearGradient>
+Sou Adrian Ariel, desenvolvedor com foco em **back-end com C# e ASP.NET Core**, **interfaces com React e JavaScript** e **banco de dados SQL**. Também trabalho bastante com consultas SQL e gosto de entender os dados e as regras de negócio por trás de cada funcionalidade.
+   <img src="./header.svg" width="100%" alt="Adrian Ariel — Desenvolvedor de Software" />
 
-    <style>
-      .sans {
-        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif;
-      }
-      .mono {
-        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
-      }
-      .eyebrow {
-        font-size: 11px;
-        font-weight: 500;
-        letter-spacing: 3px;
-        fill: #8E8E98;
-      }
-      .name {
-        font-size: 48px;
-        font-weight: 600;
-        letter-spacing: -0.8px;
-        fill: #F4F4F5;
-      }
-      .stack {
-        font-size: 13px;
-        letter-spacing: 0.4px;
-        fill: #A1A1AA;
-      }
-      .sep {
-        fill: #52525B;
-      }
-      .handle {
-        font-size: 11.5px;
-        letter-spacing: 0.6px;
-        fill: #6E6E77;
-      }
-      .dot-pulse {
-        animation: subtlePulse 3.6s ease-in-out infinite;
-      }
-      @keyframes subtlePulse {
-        0%, 100% { opacity: 0.55; }
-        50% { opacity: 1; }
-      }
-    </style>
-  </defs>
+Gosto de construir projetos completos, do modelo de dados e da API até a interface. Alguns projetos nasceram e foram feitos sem assistência de IA; em outros, parti de ideias próprias e usei IA como apoio para explorar, desenvolver e refinar a solução. Deixo essa diferença clara nos projetos em destaque.
+<br>
 
-  <g clip-path="url(#cardClip)">
-    <!-- Background -->
-    <rect x="0" y="0" width="900" height="260" fill="url(#bgGrad)"/>
-    <rect x="0" y="0" width="900" height="260" fill="url(#sheen)"/>
+## Tecnologias
+<a href="https://www.linkedin.com/in/adrian-ariel-2b23b3349/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" /></a>
+<a href="mailto:pedaeadr@gmail.com"><img src="https://img.shields.io/badge/E--mail-0d1117?style=flat-square&logo=gmail&logoColor=58a6ff" alt="E-mail" /></a>
 
-    <!-- Faded minimalist dot matrix on the right -->
-    <rect x="0" y="0" width="900" height="260" fill="url(#dotGrid)" opacity="0.075" mask="url(#gridFade)"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,react,js,html,css,sql,git,github,vscode,visualstudio&theme=dark" alt="C#, .NET, React, JavaScript, HTML, CSS, SQL, Git, GitHub e ferramentas de desenvolvimento" />
+</p>
 
-    <!-- Subtle architectural geometric lines on the right -->
-    <g fill="none" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="1">
-      <rect x="688" y="54" width="152" height="152" rx="6"/>
-      <rect x="708" y="74" width="112" height="112" rx="4" stroke-opacity="0.045"/>
-      <line x1="664" y1="130" x2="864" y2="130" stroke-opacity="0.04"/>
-      <line x1="764" y1="30" x2="764" y2="230" stroke-opacity="0.04"/>
-    </g>
+**Back-end:** C#, .NET, ASP.NET Core, APIs REST  
+**Front-end:** React, JavaScript, HTML e CSS  
+**Dados:** SQL, consultas e modelagem relacional  
+**Ferramentas:** Git, GitHub, Visual Studio e VS Code
+</div>
 
-    <!-- Restrained geometric monogram (A) -->
-    <g transform="translate(764, 130)" fill="none" stroke="#E4E4E7" stroke-opacity="0.16" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M -22 20 L 0 -24 L 22 20"/>
-      <line x1="-12" y1="6" x2="12" y2="6" stroke-opacity="0.12"/>
-    </g>
+## Projetos feitos sem assistência de IA
+<br>
 
-    <!-- Subtle corner registration tick -->
-    <g stroke="#3F3F46" stroke-width="1" opacity="0.65">
-      <line x1="844" y1="224" x2="844" y2="232"/>
-      <line x1="836" y1="228" x2="844" y2="228"/>
-    </g>
+Projetos que desenvolvi por conta própria, incluindo estudos e experimentos:
+### Sobre
 
-    <!-- Minimal left accent bar -->
-    <rect x="52" y="64" width="2" height="132" rx="1" fill="#E4E4E7" opacity="0.14"/>
+| Projeto | O que é |
+| --- | --- |
+| [EclipseWall — API](https://github.com/pedaeadr-hash/EclipseWall-API) | Back-end em C# para a plataforma EclipseWall. |
+| [EclipseWall — Front](https://github.com/pedaeadr-hash/EclipseWall-Front) | Interface web do EclipseWall. |
+| [EclipseWall — Landing Page](https://github.com/pedaeadr-hash/Eclipse-Wall-LandingPage) | Página de apresentação do projeto EclipseWall. |
+| [TimeSleep](https://github.com/pedaeadr-hash/TimeSleep) | Projeto de temporizador para desligamento do computador. |
+| [Steam](https://github.com/pedaeadr-hash/Steam) | Projeto de interface web inspirado em uma loja de jogos. |
+| [Dropbase](https://github.com/pedaeadr-hash/Dropbase) | Projeto de aplicação web com versões de front-end e back-end. |
+| [Troupiet Site](https://github.com/pedaeadr-hash/Troupiet-Site) | Projeto de site desenvolvido com HTML, CSS e JavaScript. |
+| [Estudos C#](https://github.com/pedaeadr-hash/estudos-csharp) · [Learning C#](https://github.com/pedaeadr-hash/learning-C-OS2.0) | Repositórios de prática e aprendizado com C#. |
+Desenvolvedor focado em **APIs REST com C# / ASP.NET Core** e **interfaces em React**, cursando Análise e Desenvolvimento de Sistemas.
 
-    <!-- Typography -->
-    <g transform="translate(76, 0)">
-      <!-- Eyebrow -->
-      <circle class="dot-pulse" cx="4" cy="74" r="2.6" fill="#E4E4E7"/>
-      <text x="16" y="78" class="sans eyebrow">FULL-STACK DEVELOPER</text>
+## Ideias autorais desenvolvidas com apoio de IA
+Minha formação técnica em Administração me faz começar pelo problema, não pelo código: entender a regra de negócio, mapear o fluxo e só então modelar a solução. No desenvolvimento, prezo por orientação a objetos, código limpo e projetos que funcionam de ponta a ponta.
 
-      <!-- Name -->
-      <text x="0" y="132" class="sans name">Adrian Ariel</text>
+Também crio projetos a partir de ideias minhas e uso IA como ferramenta de apoio durante o desenvolvimento e o refinamento:
+```csharp
+public record Adrian
+{
+    public string   Formacao    => "Análise e Desenvolvimento de Sistemas (cursando)";
+    public string[] Back        => ["C#", "ASP.NET Core", "APIs REST"];
+    public string[] Front       => ["React", "JavaScript", "HTML", "CSS"];
+    public string[] Extras      => ["Python", "Git", "Automação"];
+    public string   Diferencial => "Regra de negócio antes do código.";
+}
+```
 
-      <!-- Hairline divider -->
-      <rect x="0" y="152" width="440" height="1" fill="url(#ruleGrad)"/>
+- [Nexus](https://github.com/pedaeadr-hash/Nexus)
+- [GhostPad](https://github.com/pedaeadr-hash/GhostPad)
+- [Silhueta](https://github.com/pedaeadr-hash/silhueta) · [Servidor](https://github.com/pedaeadr-hash/Silhueta-servidor)
+- [Dropbase-BE](https://github.com/pedaeadr-hash/Dropbase-BE)
+<br>
 
-      <!-- Tech stack -->
-      <text x="0" y="182" class="mono stack">
-        C#<tspan class="sep">  ·  </tspan>.NET<tspan class="sep">  ·  </tspan>ASP.NET Core<tspan class="sep">  ·  </tspan>JavaScript<tspan class="sep">  ·  </tspan>Python
-      </text>
+## Minha atividade no GitHub
+### Stack
 
-      <!-- Subtle handle -->
-      <text x="0" y="216" class="mono handle">github.com/adrian-ariel</text>
-    </g>
-  </g>
+<p align="center">
+  <img src="https://ghchart.rshah.org/58a6ff/pedaeadr-hash" alt="Calendário de contribuições de Adrian no GitHub" width="100%" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,react,js,html,css,py,git,github,vscode,visualstudio&theme=dark" alt="Stack" />
+</p>
 
-  <!-- Crisp 1px outer frame -->
-  <rect x="0.5" y="0.5" width="899" height="259" rx="10" fill="none" stroke="url(#borderGrad)" stroke-width="1"/>
-</svg>
+<p align="center"><sub>O calendário mostra as contribuições públicas do perfil e é atualizado pela fonte do gráfico.</sub></p>
+
+## Em evolução
+
+Atualmente estou aprofundando meus estudos em C#, desenvolvimento de APIs, React e SQL, aplicando o que aprendo em projetos próprios.
+<br>
+
+### Projetos
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SEU_USUARIO/EclipseWall-API"><b>EclipseWall-API</b></a><br>
+      <sub>Web API em ASP.NET Core que serve a plataforma de wallpapers EclipseWalls.</sub><br><br>
+      <code>C#</code> <code>ASP.NET Core</code> <code>REST</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SEU_USUARIO/Dropbase-BE"><b>Dropbase-BE</b></a><br>
+      <sub>Backend do Dropbase: upload, armazenamento e gerenciamento de arquivos.</sub><br><br>
+      <code>C#</code> <code>ASP.NET Core</code> <code>REST</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SEU_USUARIO/Nexus"><b>Nexus</b></a><br>
+      <sub>Clone do Discord com servidores, canais, mensagens em tempo real e chamadas de voz e vídeo.</sub><br><br>
+      <code>JavaScript</code> <code>Tempo real</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SEU_USUARIO/GhostPad"><b>GhostPad</b></a><br>
+      <sub>Usa o celular como ponte Bluetooth para jogar no PC com qualquer controle, emulando um Xbox 360 virtual.</sub><br><br>
+      <code>Python</code> <code>Flet</code> <code>Bluetooth</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SEU_USUARIO/TimeSleep"><b>TimeSleep</b></a><br>
+      <sub>Sleep timer para PC inspirado nas TVs: dial circular, janela própria e notificações.</sub><br><br>
+      <code>JavaScript</code> <code>Desktop</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SEU_USUARIO/Steam"><b>Steam</b></a><br>
+      <sub>Site de jogos com visual escuro e imersivo: carrossel de destaques, lançamentos e trailers.</sub><br><br>
+      <code>JavaScript</code> <code>UI</code>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+### Agora
+
+- Aprofundando arquitetura de APIs REST em C#
+- Integrando React e ASP.NET Core em projetos completos
+- Aberto a oportunidades e colaborações
+
+<br>
+
+<div align="center">
+  <sub>Ideias viram projetos. Projetos viram aprendizado.</sub>
+  <sub>Construindo, quebrando e aprendendo, um commit por vez.</sub>
+</div>
