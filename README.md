@@ -1,18 +1,4 @@
-<div align="center">
 
-<img src="./header.svg" width="100%" alt="Cabeçalho animado de Adrian Ariel" />
-
-<p>
-  <a href="https://github.com/pedaeadr-hash">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/adrian-ariel-2b23b3349/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:pedaeadr@gmail.com">E-mail</a>
-</p>
-
-</div>
-
----
 
 ## Sobre mim
 
