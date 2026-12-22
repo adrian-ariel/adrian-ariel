@@ -1,7 +1,49 @@
+<h1 align="center">Hey, I'm Adrian 👋</h1>
+
+---
+
 <p align="center">
-<img src="./header.svg" width="100%" alt="Adrian Ariel — C# / .NET Developer" />
-</p>Desenvolvedor focado em C# / .NET, construindo APIs REST, aplicações em tempo real, ferramentas desktop e automações com código limpo e arquitetura enxuta.Stack PrincipalÁreaTecnologiasBack-endC# · .NET (8 / 10) · ASP.NET Core · Entity Framework Core · SignalRDados & InfraSQL · Supabase · Docker · Linux · TailscaleFront-end & WebJavaScript · React · Vite · WebRTC · PWADesktop, IA & AutomaçãoPython · ONNX Runtime · DirectML · GTK3 / Cairo · Flet · FlaskProjetos em DestaqueRepositórioStackDescriçãoEclipseWall-APIC# ASP.NET Core EF Core DockerAPI back-end da plataforma EclipseWallSilhueta-servidorC# .NET 10 ONNX Runtime DirectMLServidor de processamento local e remoção de fundo com aceleração por GPUPcMonitorC# .NET 8 SignalR PWAMonitoramento de hardware em tempo real com notificações Web Push via Tailscalecodex-meter-desktopC# .NET 10Versão desktop do medidor Codex MeterDropbase-BEC# ASP.NET Core SupabaseBack-end do projeto DropbasesilhuetaJavaScript Transformers.jsRemoção de fundo diretamente no navegadorNexusWebRTC JavaScriptAplicação de comunicação em tempo realGhostPadPython Flet BluetoothPonte de controle via BluetoothTimeSleepPython Flask pywebviewUtilitário desktop com interface web embutida<p align="center">
-<sub>
-<a href="https://github.com/adrian-ariel">github.com/adrian-ariel</a>
-</sub>
+  <code>&gt; building things that work.</code>
+</p>
+
+<h3 align="center">C# &amp; .NET Developer · Full-Stack Engineer · AI &amp; Desktop Tools</h3>
+
+<p align="center">
+  <a href="https://github.com/adrian-ariel"><strong>GitHub</strong> (@adrian-ariel)</a>
+</p>
+
+<p align="center">
+  Software developer focused on <b>C# / .NET</b>, <b>React</b>, <b>JavaScript</b>, and <b>Python</b> — building REST APIs, real-time web apps, local AI workflows, and lightweight desktop tools with clean architecture.
+</p>
+
+---
+
+## ⚡ What I Do
+
+- **Back-End & APIs** — Designing REST APIs and real-time services with C#, .NET (8 / 10), ASP.NET Core, Entity Framework Core, SignalR, Docker, and Supabase.
+- **Front-End & Real-Time Web** — Building dark, responsive interfaces and PWAs with JavaScript, React, Vite, and WebRTC.
+- **Local AI & Media Processing** — Running computer vision and background-removal models locally via ONNX Runtime, DirectML, and Transformers.js (`BiRefNet` / `MODNet`).
+- **Desktop Tools & Automation** — Creating lightweight Windows utilities and bridges using Python, Flet, Bluetooth, Flask/pywebview, and Tailscale.
+
+---
+
+## 📌 Featured Projects
+
+| Project | Stack | Description |
+| :--- | :--- | :--- |
+| [**EclipseWall-API**](https://github.com/adrian-ariel/EclipseWall-API) | `C#` · `ASP.NET Core` · `EF Core` · `Docker` | Web API back-end powering the EclipseWalls wallpaper platform. |
+| [**silhueta**](https://github.com/adrian-ariel/silhueta) | `JavaScript` · `Transformers.js` · `BiRefNet/MODNet` | Browser-based background remover with edge refinement, brushes, effects, ZIP batching, and image converter. |
+| [**Silhueta-servidor**](https://github.com/adrian-ariel/Silhueta-servidor) | `C#` · `.NET 10` · `ONNX Runtime` · `DirectML` | Optional local server for high-precision BiRefNet 1024 background removal on Windows. |
+| [**Nexus**](https://github.com/adrian-ariel/Nexus) | `JavaScript` · `WebRTC` | Discord-inspired real-time communication app with servers, text channels, voice, and video calls. |
+| [**PcMonitor**](https://github.com/adrian-ariel/PcMonitor) | `C#` · `ASP.NET Core` · `SignalR` · `PWA` · `Tailscale` | Real-time Windows CPU/GPU monitor with iPhone PWA dashboard and push alerts. |
+| [**GhostPad**](https://github.com/adrian-ariel/GhostPad) | `Python` · `Flet` · `Bluetooth` | Uses your phone as a Bluetooth bridge so Windows sees any controller as a virtual Xbox 360 gamepad. |
+| [**TimeSleep**](https://github.com/adrian-ariel/TimeSleep) | `JavaScript` · `Desktop` | TV-style sleep timer for Windows with a circular dial, notifications, and automatic shutdown. |
+| [**codex-meter**](https://github.com/adrian-ariel/codex-meter) | `JavaScript` · `PWA` | Local dashboard installable on iPhone to track Codex usage. |
+| [**codex-meter-desktop**](https://github.com/adrian-ariel/codex-meter-desktop) | `C#` · `.NET` | Compact Windows desktop widget for tracking real Codex limits with CLI commands. |
+| [**Dropbase-BE**](https://github.com/adrian-ariel/Dropbase-BE) | `C#` · `ASP.NET Core` · `Supabase` | Back-end API for file upload, storage, and management in Dropbase. |
+
+---
+
+<p align="center">
+  <sub>Built by <a href="https://github.com/adrian-ariel">Adrian Ariel</a> · github.com/adrian-ariel</sub>
 </p>
